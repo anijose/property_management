@@ -1,1 +1,12 @@
 .claude/
+node_modules/
+server/.env
+
+# Personal financial documents (PDFs, Excel)
+Files/
+
+# Runtime data — personal financial records derived from documents
+server/data/
+
+# Build output
+client/dist/
